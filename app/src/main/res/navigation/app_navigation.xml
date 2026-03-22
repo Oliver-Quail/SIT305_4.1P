@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/nav_events"
+    android:id="@+id/app_navigation">
+
+    <fragment
+        android:id="@+id/nav_events"
+        android:name="com.example.myapplication.EventsFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_events">
+        <action
+            android:id="@+id/view_event_action"
+            app:destination="@+id/view_event_fragment">
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_add_events"
+        android:name="com.example.myapplication.AddEventsFragment"
+        android:label="Add Events"
+        tools:layout="@layout/fragment_add_events">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/view_event_fragment"
+        android:name="com.example.myapplication.ViewEventFragment"
+        tools:layout="@layout/fragment_view_event"
+        android:label="View event">
+        <action
+            android:id="@+id/modify_event"
+            app:destination="@+id/nav_add_events"/>
+    </fragment>
+
+</navigation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_events"
+        android:title="Events"
+        android:icon="@drawable/calendar_outline"/>
+
+    <item android:id="@+id/nav_add_events"
+        android:title="Add"
+        android:icon="@drawable/add_outline"/>
+</menu>
